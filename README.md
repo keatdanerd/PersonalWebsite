@@ -1,22 +1,13 @@
-# keatonraney.com: site files
+# keatonraney.com
 
+Plain HTML and CSS. No build step.
 
-```
-index.html      Home: video hero, bio, links to the other pages, news
-research.html   Current and past research, plus presentations
-honors.html     Honors & awards
-teaching.html   Teaching, leadership & service
-cv.html         Web CV; the "Save as PDF" button prints a clean PDF
-beyond.html     Drawing, running, reading, science & faith
-contact.html    Contact
-favicon.svg     Browser-tab icon (KR monogram)
-assets/css/site.css   All styles (colors and fonts are set at the top)
-assets/js/site.js     Mobile menu, scroll effects, email link
-```
+Pages: index.html (Home), research.html, teaching.html, beyond.html, contact.html
+Styles: assets/css/site.css (colors are at the top)
+Script: assets/js/site.js (fills in email links; pauses the video for people who turn off motion)
+CV: Keaton_Raney_CV.pdf (replace it with a new version under the same name)
+Images and video: the existing Images/ and Videos/ folders, plus Images/hero-poster.jpg
+(shown while the hero video loads)
 
-## Things to update over time
-- **New photos:** The Quantum Sensing project on `research.html` uses a diagram. Swap in a photo of your UT setup when you have one.
-- **Publications:** Add them to the Presentations & Publications list on `research.html` and to `cv.html`.
-- **Google Scholar and ORCID:** There's a commented-out template in `contact.html`.
-- **"Last updated" date:** Search each page for "Last updated November 2026" and change it.
-- **Colors:** Edit `--accent` (UT burnt orange) and `--ink` at the top of `site.css`.
+To update: News items are in index.html; publications and presentations are at the
+bottom of research.html; change "Last updated" in each page's footer.
